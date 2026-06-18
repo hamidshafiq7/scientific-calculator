@@ -1,6 +1,6 @@
 # Scientific Calculator (C++)
 
-LIVE AT: [https://hamidshafiq1.github.io/scientific-calculator/](https://hamidshafiq1.github.io/scientific-calculator/)
+LIVE AT: [https://hamidshafiq7.github.io/scientific-calculator/](https://hamidshafiq7.github.io/scientific-calculator/)
 
 A command-line scientific calculator built in C++17 with a recursive-descent expression parser.
 
